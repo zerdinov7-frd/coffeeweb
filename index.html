@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Coffee — Start Your Day</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- AOS CDN -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#banner" data-aos="fade-down" data-aos-duration="600">☕ <span>Coffee</span></a>
+
+      <nav class="navigation" id="navigation" aria-label="Main Navigation" data-aos="fade-down" data-aos-duration="600">
+        <ul>
+          <li><a href="#banner">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- BANNER -->
+  <section class="banner" id="banner">
+    <div class="floating-beans" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="banner-overlay"></div>
+
+    <div class="container banner-inner">
+      <h1 class="typing-text" id="typing">Start Your Day With Coffee</h1>
+      <p class="lead" data-aos="fade-up" data-aos-delay="200">Freshly brewed perfection, made with love and a touch of future energy.</p>
+      <a class="btn" href="#menu" data-aos="zoom-in" data-aos-delay="400">Our Menu</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal" data-aos="fade-right">
+          <h2 class="title"><span>A</span>bout Us</h2>
+          <p>We blend aroma, taste and comfort to create moments worth savoring. From the first sip to the last drop — inspiration and calm.</p>
+        </div>
+        <div class="about-image reveal" data-aos="fade-left">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&w=1200&q=80" alt="Coffee cup">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header reveal" data-aos="fade-up">
+        <h2 class="title">Our <span>M</span>enu</h2>
+        <p>Carefully roasted, beautifully served — the flavor of dreams.</p>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card reveal" data-aos="fade-up" data-aos-delay="100">
+          <div class="img-wrap"><img src="images/espresso.avif" alt="Espresso"></div>
+          <h3>Espresso</h3>
+          <p>Short, bold, honest.</p>
+        </article>
+
+        <article class="menu-card reveal" data-aos="fade-up" data-aos-delay="240">
+          <div class="img-wrap"><img src="images/latte.avif" alt="Latte"></div>
+          <h3>Latte</h3>
+          <p>Soft foam, warm vibes.</p>
+        </article>
+
+        <article class="menu-card reveal" data-aos="fade-up" data-aos-delay="380">
+          <div class="img-wrap"><img src="images/harris-vo-JpQGEArmG0I-unsplash.jpg" alt="Cappuccino"></div>
+          <h3>Cappuccino</h3>
+          <p>Classic texture, modern soul.</p>
+        </article>
+      </div>
+
+      <div class="centered reveal" data-aos="fade-up" data-aos-delay="520">
+        <a class="btn outline" href="#contact">View All</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal" data-aos="fade-up">
+        <h2 class="title"><span>C</span>ontact Us</h2>
+        <p>We’re one sip away from a great conversation.</p>
+      </div>
+
+      <div class="contact-wrap reveal" data-aos="fade-up" data-aos-delay="160">
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="field-row">
+            <input type="text" name="name" placeholder="Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+          </div>
+          <textarea name="message" placeholder="Message" rows="5" required></textarea>
+          <div class="form-actions">
+            <button type="submit" class="btn">Send Message</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner reveal" data-aos="fade-up">
+      <p>© <span id="year"></span> Coffee. All rights reserved.</p>
+      <div class="socials">
+        <a href="https://www.instagram.com/_zerdinov_01?igsh=MWVxM2Mzcjc2cThibA%3D%3D&utm_source=qr" aria-label="instagram"><i class='bx bxl-instagram-alt' ></i></a>
+        <a href="https://twitter.com/i/flow/login" aria-label="twitter"><i class='bx bxl-twitter' ></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script src="script.js"></script>
+  <script>
+    AOS.init({ offset: 120, duration: 800, easing: 'ease-in-out', once: true });
+  </script>
+</body>
+</html>
